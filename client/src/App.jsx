@@ -7,7 +7,7 @@ function App() {
         <header className="sticky top-0 z-10 border-b border-slate-800/70 bg-slate-950/80 backdrop-blur">
           <div className="py-5 text-center">
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
-              Nova AI
+              Cortex AI
             </h1>
             <p className="mt-2 text-sm text-slate-400 sm:text-base">
               A full-stack AI chatbot built with React, Express, and Google’s

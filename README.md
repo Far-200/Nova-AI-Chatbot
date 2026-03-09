@@ -1,6 +1,6 @@
-# 🚀 Nova AI
+# 🚀 Cortex AI
 
-**Nova AI** is a clean full-stack AI chatbot built with **React + Express** and powered by the **Google Gemini API**.
+**Cortex AI** is a clean full-stack AI chatbot built with **React + Express** and powered by the **Google Gemini API**.
 
 It focuses on a **developer-friendly chat experience**, supporting formatted responses, code blocks, and contextual follow-up questions.
 
@@ -38,7 +38,7 @@ Backend
 ## 📂 Project Structure
 
 ```
-Nova-AI
+Cortex-AI
 │
 ├── client
 │   ├── src
@@ -62,8 +62,8 @@ Nova-AI
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/Far-200/Nova-AI.git
-cd Nova-AI
+git clone https://github.com/Far-200/cortex-ai-assistant.git
+cd Cortex-AI
 ```
 
 ---
@@ -128,13 +128,13 @@ http://localhost:5173
 
 ## 💡 Example Usage
 
-Ask Nova:
+Ask Cortex:
 
 ```
 Write a Python function for factorial
 ```
 
-Nova will respond with:
+Cortex will respond with:
 
 - formatted explanation
 - syntax highlighted code
