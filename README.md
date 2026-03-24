@@ -165,3 +165,9 @@ This project is licensed under the **MIT License**.
 **Farhaan Khan**
 
 CSE Student • Full-stack Builder • AI Explorer
+
+---
+
+### Project Status: Halted Due to college internals🫠
+
+---
