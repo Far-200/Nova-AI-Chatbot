@@ -170,4 +170,4 @@ CSE Student • Full-stack Builder • AI Explorer
 
 ### Project Status: Halted Due to college internals🫠
 
----
+## Depreciated🫠
